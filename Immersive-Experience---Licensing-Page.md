@@ -47,4 +47,8 @@ EnderCore is a core mod of EnderIO and EnderZoo
 
 [Railcraft](http://railcraft.info/wiki/info:license)
 
+[Wawla](https://minecraft.curseforge.com/projects/wawla-what-are-we-looking-at)
+[Waila](https://mods.curse.com/mc-mods/minecraft/waila)
+[Waila Harvestability](https://mods.curse.com/mc-mods/minecraft/waila-harvestability)
+
 And that is all the licenses as of 8/19/2017. Cheers!
