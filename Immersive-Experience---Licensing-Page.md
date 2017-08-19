@@ -57,7 +57,6 @@ EnderCore is a core mod of EnderIO and EnderZoo,
 
 [Tinker's Construct](https://mods.curse.com/mc-mods/minecraft/tinkers-construct),
 [TAIGA](https://github.com/TeamFRM/TAIGA/blob/master/LICENCE),
-[Tinkers' Defense/Defence](https://mods.curse.com/mc-mods/minecraft/226910-tinkers-defense)
 
 [Industrial Craft 2](https://mods.curse.com/mc-mods/minecraft/242638-industrial-craft),
 [Industrial Wires](https://mods.curse.com/mc-mods/minecraft/251121-industrial-wires)
