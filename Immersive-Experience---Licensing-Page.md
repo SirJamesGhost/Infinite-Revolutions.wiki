@@ -51,4 +51,6 @@ EnderCore is a core mod of EnderIO and EnderZoo
 [Waila](https://mods.curse.com/mc-mods/minecraft/waila)
 [Waila Harvestability](https://mods.curse.com/mc-mods/minecraft/waila-harvestability)
 
+[MineFactory Reloaded by skyboy](http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/1292152-powercrystals-mods-minefactoryreloaded)
+
 And that is all the licenses as of 8/19/2017. Cheers!
