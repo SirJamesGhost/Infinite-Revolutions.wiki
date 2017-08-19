@@ -3,7 +3,7 @@ Stated below are the licenses for the mods used in Immersive Experience
 
 [Applied Energistics 2](http://ae-mod.info/)
 
-[Base Metals, MMD Ore Spawn, Modern Metals, and Nether Metals:(https://github.com/cyanobacterium/BaseMetals/blob/master/LICENSE)
+[Base Metals, MMD Ore Spawn, Modern Metals, Nether Metals](https://github.com/cyanobacterium/BaseMetals/blob/master/LICENSE)
 
 [Baubles](http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/1294623-baubles-1-4-6-1-5-1-updated-2017-8-2)
 
@@ -46,3 +46,5 @@ EnderCore is a core mod of EnderIO and EnderZoo
 [ZeroCore](https://mods.curse.com/mc-mods/minecraft/247921-zerocore)
 
 [Railcraft](http://railcraft.info/wiki/info:license)
+
+And that is all the licenses as of 8/19/2017. Cheers!
