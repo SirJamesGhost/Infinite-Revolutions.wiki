@@ -50,7 +50,20 @@ EnderCore is a core mod of EnderIO and EnderZoo
 [Wawla](https://minecraft.curseforge.com/projects/wawla-what-are-we-looking-at)
 [Waila](https://mods.curse.com/mc-mods/minecraft/waila)
 [Waila Harvestability](https://mods.curse.com/mc-mods/minecraft/waila-harvestability)
+[Hwyla](https://mods.curse.com/mc-mods/minecraft/253449-hwyla)
 
 [MineFactory Reloaded by skyboy](http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/1292152-powercrystals-mods-minefactoryreloaded)
+
+[Tinker's Construct](https://mods.curse.com/mc-mods/minecraft/tinkers-construct)
+[TAIGA](https://github.com/TeamFRM/TAIGA/blob/master/LICENCE)
+[Tinkers' Defense/Defence](https://mods.curse.com/mc-mods/minecraft/226910-tinkers-defense)
+
+[Industrial Craft 2](https://mods.curse.com/mc-mods/minecraft/242638-industrial-craft)
+[Industrial Wires](https://mods.curse.com/mc-mods/minecraft/251121-industrial-wires)
+
+[Thermal Foundation](https://mods.curse.com/mc-mods/minecraft/222880-thermal-foundation)
+[Thermal Foundation Github](https://github.com/CoFH/ThermalFoundation/blob/master/LICENSE.txt)
+[CoFH Core](https://mods.curse.com/mc-mods/minecraft/cofhcore)
+[Redstone Flux API](https://mods.curse.com/mc-mods/minecraft/270789-redstone-flux)
 
 And that is all the licenses as of 8/19/2017. Cheers!
