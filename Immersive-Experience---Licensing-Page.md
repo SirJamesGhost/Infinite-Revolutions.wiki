@@ -17,28 +17,29 @@ Stated below are the licenses for the mods used in Immersive Experience
 
 Connected Textures: Sub-mod of Chisel
 
-[EnderIO](https://github.com/SleepyTrousers/EnderIO/blob/master/LICENSE)
-EnderCore is a core mod of EnderIO and EnderZoo
-[EnderZoo](https://mods.curse.com/mc-mods/minecraft/225247-ender-zoo)
+[EnderIO](https://github.com/SleepyTrousers/EnderIO/blob/master/LICENSE),
+EnderCore is a core mod of EnderIO and EnderZoo,
+[EnderZoo](https://mods.curse.com/mc-mods/minecraft/225247-ender-zoo),
 
 [ExtraUtilities](http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/wip-mods/1443963-extra-utilities-v1-1-0k)
 
-[Extreme Reactors (Link I)](https://mods.curse.com/mc-mods/minecraft/250277-extreme-reactors)
+[Extreme Reactors (Link I)](https://mods.curse.com/mc-mods/minecraft/250277-extreme-reactors),
 [Extreme Reactors (Link II)](http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/2731713-extreme-reactors-a-big-reactors-port-to-mc-1-9-4-1)
 
 [Immersive Craft](https://mods.curse.com/mc-mods/minecraft/241268-immersive-craft)
 
-[Immersive Engineering](https://mods.curse.com/mc-mods/minecraft/231951-immersive-engineering)
+[Immersive Engineering](https://mods.curse.com/mc-mods/minecraft/231951-immersive-engineering),
 [Immersive Petroleum](https://mods.curse.com/mc-mods/minecraft/268250-immersive-petroleum)
+
 [Iron Chest](https://mods.curse.com/mc-mods/minecraft/228756-iron-chests)
 
 [Journey Maps](http://journeymap.info/Modpack_FAQ)
 
-[Malisis Core](https://mods.curse.com/mc-mods/minecraft/223896-malisiscore)
+[Malisis Core](https://mods.curse.com/mc-mods/minecraft/223896-malisiscore),
 [Malisis Doors](http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/2076338-malisisdoors-1-12-7-0-4-1-11-2-6-1-3-03-08-2017)
 
-[OpenBlocks](https://mods.curse.com/mc-mods/minecraft/228816-openblocks)
-[OpenModsLib](https://mods.curse.com/mc-mods/minecraft/228815-openmodslib)
+[OpenBlocks](https://mods.curse.com/mc-mods/minecraft/228816-openblocks),
+[OpenModsLib](https://mods.curse.com/mc-mods/minecraft/228815-openmodslib),
 [Pam's HarvestCraft](https://mods.curse.com/mc-mods/minecraft/221857-pams-harvestcraft)
 
 [RFTools and Addons](https://mods.curse.com/mc-mods/minecraft/224641-rftools)
@@ -47,23 +48,23 @@ EnderCore is a core mod of EnderIO and EnderZoo
 
 [Railcraft](http://railcraft.info/wiki/info:license)
 
-[Wawla](https://minecraft.curseforge.com/projects/wawla-what-are-we-looking-at)
-[Waila](https://mods.curse.com/mc-mods/minecraft/waila)
-[Waila Harvestability](https://mods.curse.com/mc-mods/minecraft/waila-harvestability)
-[Hwyla](https://mods.curse.com/mc-mods/minecraft/253449-hwyla)
+[Wawla](https://minecraft.curseforge.com/projects/wawla-what-are-we-looking-at),
+[Waila](https://mods.curse.com/mc-mods/minecraft/waila),
+[Waila Harvestability](https://mods.curse.com/mc-mods/minecraft/waila-harvestability),
+[Hwyla](https://mods.curse.com/mc-mods/minecraft/253449-hwyla),
 
 [MineFactory Reloaded by skyboy](http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/1292152-powercrystals-mods-minefactoryreloaded)
 
-[Tinker's Construct](https://mods.curse.com/mc-mods/minecraft/tinkers-construct)
-[TAIGA](https://github.com/TeamFRM/TAIGA/blob/master/LICENCE)
+[Tinker's Construct](https://mods.curse.com/mc-mods/minecraft/tinkers-construct),
+[TAIGA](https://github.com/TeamFRM/TAIGA/blob/master/LICENCE),
 [Tinkers' Defense/Defence](https://mods.curse.com/mc-mods/minecraft/226910-tinkers-defense)
 
-[Industrial Craft 2](https://mods.curse.com/mc-mods/minecraft/242638-industrial-craft)
+[Industrial Craft 2](https://mods.curse.com/mc-mods/minecraft/242638-industrial-craft),
 [Industrial Wires](https://mods.curse.com/mc-mods/minecraft/251121-industrial-wires)
 
-[Thermal Foundation](https://mods.curse.com/mc-mods/minecraft/222880-thermal-foundation)
-[Thermal Foundation Github](https://github.com/CoFH/ThermalFoundation/blob/master/LICENSE.txt)
-[CoFH Core](https://mods.curse.com/mc-mods/minecraft/cofhcore)
-[Redstone Flux API](https://mods.curse.com/mc-mods/minecraft/270789-redstone-flux)
+[Thermal Foundation](https://mods.curse.com/mc-mods/minecraft/222880-thermal-foundation),
+[Thermal Foundation Github](https://github.com/CoFH/ThermalFoundation/blob/master/LICENSE.txt),
+[CoFH Core](https://mods.curse.com/mc-mods/minecraft/cofhcore),
+[Redstone Flux API](https://mods.curse.com/mc-mods/minecraft/270789-redstone-flux),
 
 And that is all the licenses as of 8/19/2017. Cheers!
