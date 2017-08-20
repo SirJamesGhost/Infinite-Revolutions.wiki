@@ -1,4 +1,4 @@
-Stated below are the licenses for the mods used in Immersive Experience                                              
+Stated below are the licenses for the mods used in Infinite Revolutions                                          
 [Angel Ring To Bauble](https://mods.curse.com/mc-mods/minecraft/256224-angel-ring-to-bauble)
 
 [Applied Energistics 2](http://ae-mod.info/)
