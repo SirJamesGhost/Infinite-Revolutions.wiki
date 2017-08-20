@@ -1,1 +1,2 @@
-Immersive Engineering: Featured mod of the pack, made by BluSunrize.
+Immersive Engineering is a multi-block based tech mod, styled around the Industrial Revolution and Retro-Futuristic tecnhology.
+Immersive Petroleum is an Industrial Revolution Oil Boom based mod, featuring oil drilling, refining, motorboats and projectors.
