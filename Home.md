@@ -1,3 +1,7 @@
-Greetings modders! Infinite  Revolutions is a modpack series being created by Mao04 (SirJamesGhost) on the Twitch/Curse launcher. It features Victorian/Industrial Revolution styled mod: Immersive Engineering. This is the official homepage for the modpack series. Immerse yourself in the future!.. With the past...
+The year is 1838, the first industrial revolution has been in full swing, and a modern, seemingly unthinkable phenomenon that was considered mysterious years ago was beginning to be harnessed. You, a new, intellectual engineer shall conquer this technological world with your inventions, mastering automation, mass production, and.... electricity! You can work alone without the inspiration and help of others, or take the mentality of the era and work together with your fellow engineers into the future!
 
-Formerly Immersive Experience.
+ 
+
+In this modpack, you will utilize tech mods to turn one into two, such as with the Crusher from Immersive Engineering to make one ore into two dust, then two ingots, make powerful machines out of steel, and utilize small, compact machines of EnderIO, IC2, MFR, RFTools and many more mods to dominate the singleplayer realm, or go further into multiplayer! Now, sit back, relax, have a cup of tea, and automate!
+
+ Formerly Immersive Experience. Thanks to mc
