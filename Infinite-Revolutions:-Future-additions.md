@@ -1,2 +1,2 @@
 A story-mode in Great Britain (Likely England out of the entire empire though)
-Perhaps the United States? Immersive Intergration and other IE additions. Perhaps automobiles? Infact maybe one day I could get a mod made to go with the era...
+Perhaps the United States? Immersive Intergration and other IE additions. Perhaps automobiles? Infact maybe one day I could get a mod made to go with the era...    I plan on modifying the materials for compact machines in the config, as a machine that small makes no sense to just be cobbled out of iron. Might even disable some of them.
