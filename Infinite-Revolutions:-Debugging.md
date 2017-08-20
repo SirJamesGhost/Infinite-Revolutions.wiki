@@ -1,0 +1,1 @@
+Prevention of crashes in-startup. (Perhaps it was only my Pre-Alpha version, I am testing that currently.)
