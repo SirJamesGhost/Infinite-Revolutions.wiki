@@ -66,4 +66,7 @@ EnderCore is a core mod of EnderIO and EnderZoo,
 [CoFH Core](https://mods.curse.com/mc-mods/minecraft/cofhcore),
 [Redstone Flux API](https://mods.curse.com/mc-mods/minecraft/270789-redstone-flux),
 
-And that is all the licenses as of 8/19/2017. Cheers!
+[Custom Main Menu](https://mods.curse.com/mc-mods/minecraft/226406-custom-main-menu)
+[Resource Loader](https://mods.curse.com/mc-mods/minecraft/226447-resource-loader)
+
+And that is all the licenses as of 8/20/2017. Good luck with the Eclipse tomorrow, America!
