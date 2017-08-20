@@ -4,6 +4,8 @@ The year is 1838, the first industrial revolution has been in full swing, and a 
 
 In this modpack, you will utilize tech mods to turn one into two, such as with the Crusher from Immersive Engineering to make one ore into two dust, then two ingots, make powerful machines out of steel, and utilize small, compact machines of EnderIO, IC2, MFR, RFTools and many more mods to dominate the singleplayer realm, or go further into multiplayer! Now, sit back, relax, have a cup of tea, and automate!
 
- Formerly Immersive Experience. Thanks to tclords for the new name.
+Join us in our public discord: https://discord.gg/fyGtP9k  
+Curse project site:  https://minecraft.curseforge.com/projects/infinite-revolutions
 
-Project site: https://minecraft.curseforge.com/projects/infinite-revolutions
+Formerly Immersive Experience. Thanks to tclords for the new name.
+
