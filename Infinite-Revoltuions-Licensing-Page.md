@@ -32,6 +32,7 @@ EnderCore is a core mod of EnderIO and EnderZoo,
 [Immersive Petroleum](https://mods.curse.com/mc-mods/minecraft/268250-immersive-petroleum)
 
 [Iron Chest](https://mods.curse.com/mc-mods/minecraft/228756-iron-chests)
+[Iron Backpacks](https://mods.curse.com/mc-mods/minecraft/227049-iron-backpacks)
 
 [Journey Maps](http://journeymap.info/Modpack_FAQ)
 
@@ -66,7 +67,21 @@ EnderCore is a core mod of EnderIO and EnderZoo,
 [CoFH Core](https://mods.curse.com/mc-mods/minecraft/cofhcore),
 [Redstone Flux API](https://mods.curse.com/mc-mods/minecraft/270789-redstone-flux),
 
-[Custom Main Menu](https://mods.curse.com/mc-mods/minecraft/226406-custom-main-menu)
+[Custom Main Menu](https://mods.curse.com/mc-mods/minecraft/226406-custom-main-menu),
 [Resource Loader](https://mods.curse.com/mc-mods/minecraft/226447-resource-loader)
+
+[Biomes O' Plenty](https://mods.curse.com/mc-mods/minecraft/220318-biomes-o-plenty)
+
+[Morpheus](https://mods.curse.com/mc-mods/minecraft/morpheus)
+
+[Inventory Tweaks](https://mods.curse.com/mc-mods/minecraft/223094-inventory-tweaks)
+
+[Storage Drawers](https://mods.curse.com/mc-mods/minecraft/223852-storage-drawers)
+
+[JEI](https://github.com/mezz/JustEnoughItems/blob/1.12/LICENSE.txt)
+[NEI](https://github.com/Chicken-Bones/NotEnoughItems/issues/312)
+[JER](https://mods.curse.com/mc-mods/minecraft/240630-just-enough-resources-jer)
+
+[Just a Few Fish](https://mods.curse.com/mc-mods/minecraft/235261-just-a-few-fish)
 
 And that is all the licenses as of 8/20/2017. Good luck with the Eclipse tomorrow, America!
