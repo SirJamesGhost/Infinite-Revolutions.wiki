@@ -84,4 +84,6 @@ EnderCore is a core mod of EnderIO and EnderZoo,
 
 [Just a Few Fish](https://mods.curse.com/mc-mods/minecraft/235261-just-a-few-fish)
 
-And that is all the licenses as of 8/20/2017. Good luck with the Eclipse tomorrow, America!
+https://mods.curse.com/mc-mods/minecraft/221826-custom-npcs
+
+And that is all the licenses as of 8/24/2017. Updates are coming soon that include the new mods!
