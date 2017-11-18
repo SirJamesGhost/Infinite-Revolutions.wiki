@@ -1,4 +1,4 @@
-The year is 1840, the first industrial revolution has been in full swing, and a modern, seemingly unthinkable phenomenon that was considered mysterious years ago was beginning to be harnessed. You, a new, intellectual engineer shall conquer this technological world with your inventions, mastering automation, mass production, and.... electricity! You can work alone without the inspiration and help of others, or take the mentality of the era and work together with your fellow engineers into the future!
+The year is 1840, in Britain, the first industrial revolution is in full swing, and a modern, seemingly unthinkable phenomenon that was considered mysterious years ago was beginning to be harnessed. You, a new, intellectual engineer shall conquer this technological world with your inventions, mastering automation, mass production, and.... electricity! You can work alone without the inspiration and help of others, or take the mentality of the era and work together with your fellow engineers into the future!
 
  
 
